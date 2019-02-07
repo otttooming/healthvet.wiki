@@ -7,3 +7,5 @@ Links to share viatal information.
 - [User flow (posting)](https://drive.google.com/drive/folders/15p6Jf9Vy2UQd0trrD__q36ipK0X4PMuj)
 
 - [User flow (answering)](https://drive.google.com/drive/folders/15p6Jf9Vy2UQd0trrD__q36ipK0X4PMuj)
+
+- [Ideas from existing interview (Elina)](https://docs.google.com/document/d/1ugZC7puJFwf9TGaQu7wONxT8nEmQpVU35Wocqk9gpjc/edit?usp=sharing)
